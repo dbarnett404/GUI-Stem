@@ -6,7 +6,7 @@ import javafx.application.Application;
  * Application entry point.
  *
  * <p>This class starts the JavaFX runtime and launches the
- * {@link TemperatureConverter} UI.</p>
+ * {@link App} UI.</p>
  */
 public class Main {
     /**
@@ -15,6 +15,6 @@ public class Main {
      * @param args command-line arguments
      */
     public static void main(String[] args) {
-        Application.launch(TemperatureConverter.class, args);
+        Application.launch(App.class, args);
     }
 }
