@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Maven build output
+target/
+
+# Java compiled classes
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
